@@ -1,0 +1,9 @@
+* A list of all revisions affecting file. Maybe a widget that slides in from the right of the window...
+* A menubar
+* Open/Save/Load/Refresh...
+* Basic editing functionality
+* Keybindings to open file in an external viewer
+* Project browser?
+* History/log view for file
+* Timelapse, scroll through file history
+* run git-blame in the background, show blame progress
