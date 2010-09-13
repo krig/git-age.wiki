@@ -1,1 +1,5 @@
 Welcome to the git-age wiki!
+
+h2. Screenshots
+
+!http://www.acc.umu.se/~kegie/git-age.png!
