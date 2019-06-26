@@ -8,4 +8,4 @@ Will also attempt to retrieve Gravatars for all authors in the file asynchronous
 
 h2. Screenshots
 
-!http://www.acc.umu.se/~kegie/git-age.png!
+!https://farm4.static.flickr.com/3454/3305608128_94edf84e1b_o.png!
